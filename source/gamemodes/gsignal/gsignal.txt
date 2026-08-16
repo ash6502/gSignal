@@ -1,0 +1,20 @@
+"gsignal"
+{
+	"base"		    "base"
+	"title"		    "gSignal"
+	"maps"		    "^gsig_"
+	"category"	    "other"
+	"menusystem"	"1"
+
+	"settings"
+	{
+		1
+		{
+			"name"		"gsig_maxplayers"
+			"text"		"Maximum Players"
+			"help"		"The maximum number of players. Recommended to leave it at 1."
+			"type"		"Numeric"
+			"default"	"1"
+		}
+	}
+}
